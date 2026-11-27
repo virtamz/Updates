@@ -468,5 +468,20 @@
                 type="application/octet-stream"
             />
         </item>
+        <item>
+            <title>Version 2.8.2</title>
+            <link>https://github.com/virtamz/Updates/releases/tag/v2.8.2</link>
+            <sparkle:version>727</sparkle:version>
+            <sparkle:shortVersionString>2.8.2</sparkle:shortVersionString>
+            <pubDate>Fri, 27 Nov 2026 08:21:17 +0000</pubDate>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Recorder sync now saves and releases each recording as soon as it has arrived, with no 30-minute limit, so a long backlog always makes progress.</p><p>Sync progress is shown in time, and a sync can be paused.</p>]]></description>
+            <enclosure
+                url="https://github.com/virtamz/Updates/releases/download/v2.8.2/Vord-2.8.2.zip"
+                sparkle:edSignature="GD8ToMwNZC5BcEuik+3KzcOqOMoF5jpNPlqU+fdtzJWSXL8+81jl71uu3sXhBXFcV83t6qC2tcpK9j2gEV0UBA=="
+                length="12091500"
+                type="application/octet-stream"
+            />
+        </item>
     </channel>
 </rss>
